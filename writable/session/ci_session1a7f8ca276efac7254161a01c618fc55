@@ -1,0 +1,5 @@
+<<<<<<< HEAD
+__ci_last_regenerate|i:1778228287;_ci_previous_url|s:42:"http://localhost:8080/dashboard/export-pdf";user_id|i:6;user_name|s:15:"Tsiky Fitiavana";user_email|s:25:"ts.safidiniaina@gmail.com";user_role|s:11:"utilisateur";profile_completed|b:1;profile|a:5:{s:5:"genre";s:7:"feminin";s:6:"taille";d:170;s:5:"poids";d:68;s:3:"imc";d:23.530000000000001136868377216160297393798828125;s:8:"objectif";s:17:"reduire_mon_poids";}solde|i:0;is_gold|b:0;
+=======
+__ci_last_regenerate|i:1778226459;_ci_previous_url|s:31:"http://localhost:8080/dashboard";user_id|i:1;user_name|s:17:"Utilisateur démo";user_email|s:17:"tiavina@gmail.com";user_role|s:11:"utilisateur";profile_completed|b:0;profile|a:4:{s:5:"genre";s:7:"feminin";s:6:"taille";d:165;s:5:"poids";d:50;s:3:"imc";d:18.370000000000000994759830064140260219573974609375;}__ci_vars|a:0:{}
+>>>>>>> 951798a8919d7cc96691d72bdeecf99bad94a04f

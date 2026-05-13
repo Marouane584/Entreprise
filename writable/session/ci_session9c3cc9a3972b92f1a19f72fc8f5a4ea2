@@ -1,0 +1,1 @@
+__ci_last_regenerate|i:1778402666;_ci_previous_url|s:27:"http://localhost:8080/login";registration_step1|a:5:{s:3:"nom";s:5:"Admin";s:6:"prenom";s:6:"System";s:5:"email";s:18:"admin@regime.local";s:5:"genre";s:8:"masculin";s:8:"password";s:8:"admin123";}error|s:32:"Email ou mot de passe incorrect.";__ci_vars|a:1:{s:5:"error";s:3:"old";}

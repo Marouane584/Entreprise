@@ -1,0 +1,839 @@
+DEBUG - 2026-04-22 07:43:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 07:44:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 07:44:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 07:47:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 07:48:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 07:49:38 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 07:49:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 07:49:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 07:54:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 07:56:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 07:59:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 08:00:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 08:00:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 08:00:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 08:00:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 08:02:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 08:02:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 08:02:49 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 16:01:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 16:02:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 16:06:40 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 16:07:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-22 16:10:37 --> ArgumentCountError: Too few arguments to function CodeIgniter\Router\RouteCollection::get(), 1 passed in E:\S4\Mr Rojo\ETU003339\codeigniter4\app\Config\Routes.php on line 30 and at least 2 expected
+[Method: GET, Route: emprunts]
+in SYSTEMPATH\Router\RouteCollection.php on line 1050.
+ 1 APPPATH\Config\Routes.php(30): CodeIgniter\Router\RouteCollection->get('')
+ 2 SYSTEMPATH\Router\RouteCollection.php(339): require('E:\\S4\\Mr Rojo\\ETU003339\\codeigniter4\\app\\Config\\Routes.php')
+ 3 SYSTEMPATH\CodeIgniter.php(818): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 4 SYSTEMPATH\CodeIgniter.php(441): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 16:30:35 --> ArgumentCountError: Too few arguments to function App\Controllers\EmpruntController::pret(), 0 passed in E:\S4\Mr Rojo\ETU003339\codeigniter4\system\CodeIgniter.php on line 951 and exactly 1 expected
+[Method: GET, Route: emprunts]
+in APPPATH\Controllers\EmpruntController.php on line 10.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\EmpruntController->pret()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EmpruntController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-04-22 16:32:22 --> Unknown column 'e.date_retour_prevue' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `e`.`id_emprunt`, `e`.`id_livre`, `e`.`nom_emprunteur` AS `emprunteur`, `e`.`date_emprunt`, `e`.`date_retour`, `e`.`date_retour_prevue`, `l`.`titre`
+FROM `Emprunts` `e`
+LEFT JOIN `Livres` `l` ON `l`.`id_livre` = `e`.`id_livre`
+WHERE `e`.`date_retour` IS NULL
+ORDER BY `e`.`date_emprunt` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `e`.`id_emprunt`, `e`.`id_livre`, `e`.`nom_emprunteur` AS `emprunteur`, `e`.`date_emprunt`, `e`.`date_retour`, `e`.`date_retour_prevue`, `l`.`titre`
+FROM `Emprunts` `e`
+LEFT JOIN `Livres` `l` ON `l`.`id_livre` = `e`.`id_livre`
+WHERE `e`.`date_retour` IS NULL
+ORDER BY `e`.`date_emprunt` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `e`.`id_emprunt`, `e`.`id_livre`, `e`.`nom_emprunteur` AS `emprunteur`, `e`.`date_emprunt`, `e`.`date_retour`, `e`.`date_retour_prevue`, `l`.`titre`
+FROM `Emprunts` `e`
+LEFT JOIN `Livres` `l` ON `l`.`id_livre` = `e`.`id_livre`
+WHERE `e`.`date_retour` IS NULL
+ORDER BY `e`.`date_emprunt` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `e`.`id_emprunt`, `e`.`id_livre`, `e`.`nom_emprunteur` AS `emprunteur`, `e`.`date_emprunt`, `e`.`date_retour`, `e`.`date_retour_prevue`, `l`.`titre`
+FROM `Emprunts` `e`
+LEFT JOIN `Livres` `l` ON `l`.`id_livre` = `e`.`id_livre`
+WHERE `e`.`date_retour` IS NULL
+ORDER BY `e`.`date_emprunt` DESC', [], false)
+ 5 APPPATH\Controllers\EmpruntController.php(18): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\EmpruntController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EmpruntController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 16:32:22 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'e.date_retour_prevue' in 'field list'
+[Method: GET, Route: emprunts]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `e`.`id_emprunt`, `e`.`id_livre`, `e`.`nom_emprunteur` AS `emprunteur`, `e`.`date_emprunt`, `e`.`date_retour`, `e`.`date_retour_prevue`, `l`.`titre`
+FROM `Emprunts` `e`
+LEFT JOIN `Livres` `l` ON `l`.`id_livre` = `e`.`id_livre`
+WHERE `e`.`date_retour` IS NULL
+ORDER BY `e`.`date_emprunt` DESC', [], false)
+ 2 APPPATH\Controllers\EmpruntController.php(18): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\EmpruntController->index()
+ 4 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EmpruntController))
+ 5 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 16:32:22 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'e.date_retour_prevue' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `e`.`id_emprunt`, `e`.`id_livre`, `e`.`nom_emprunteur` AS `emprunteur`, `e`.`date_emprunt`, `e`.`date_retour`, `e`.`date_retour_prevue`, `l`.`titre`
+FROM `Emprunts` `e`
+LEFT JOIN `Livres` `l` ON `l`.`id_livre` = `e`.`id_livre`
+WHERE `e`.`date_retour` IS NULL
+ORDER BY `e`.`date_emprunt` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `e`.`id_emprunt`, `e`.`id_livre`, `e`.`nom_emprunteur` AS `emprunteur`, `e`.`date_emprunt`, `e`.`date_retour`, `e`.`date_retour_prevue`, `l`.`titre`
+FROM `Emprunts` `e`
+LEFT JOIN `Livres` `l` ON `l`.`id_livre` = `e`.`id_livre`
+WHERE `e`.`date_retour` IS NULL
+ORDER BY `e`.`date_emprunt` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `e`.`id_emprunt`, `e`.`id_livre`, `e`.`nom_emprunteur` AS `emprunteur`, `e`.`date_emprunt`, `e`.`date_retour`, `e`.`date_retour_prevue`, `l`.`titre`
+FROM `Emprunts` `e`
+LEFT JOIN `Livres` `l` ON `l`.`id_livre` = `e`.`id_livre`
+WHERE `e`.`date_retour` IS NULL
+ORDER BY `e`.`date_emprunt` DESC', [], false)
+ 4 APPPATH\Controllers\EmpruntController.php(18): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\EmpruntController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EmpruntController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 16:32:22 --> [Caused by] mysqli_sql_exception: Unknown column 'e.date_retour_prevue' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `e`.`id_emprunt`, `e`.`id_livre`, `e`.`nom_emprunteur` AS `emprunteur`, `e`.`date_emprunt`, `e`.`date_retour`, `e`.`date_retour_prevue`, `l`.`titre`
+FROM `Emprunts` `e`
+LEFT JOIN `Livres` `l` ON `l`.`id_livre` = `e`.`id_livre`
+WHERE `e`.`date_retour` IS NULL
+ORDER BY `e`.`date_emprunt` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `e`.`id_emprunt`, `e`.`id_livre`, `e`.`nom_emprunteur` AS `emprunteur`, `e`.`date_emprunt`, `e`.`date_retour`, `e`.`date_retour_prevue`, `l`.`titre`
+FROM `Emprunts` `e`
+LEFT JOIN `Livres` `l` ON `l`.`id_livre` = `e`.`id_livre`
+WHERE `e`.`date_retour` IS NULL
+ORDER BY `e`.`date_emprunt` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `e`.`id_emprunt`, `e`.`id_livre`, `e`.`nom_emprunteur` AS `emprunteur`, `e`.`date_emprunt`, `e`.`date_retour`, `e`.`date_retour_prevue`, `l`.`titre`
+FROM `Emprunts` `e`
+LEFT JOIN `Livres` `l` ON `l`.`id_livre` = `e`.`id_livre`
+WHERE `e`.`date_retour` IS NULL
+ORDER BY `e`.`date_emprunt` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `e`.`id_emprunt`, `e`.`id_livre`, `e`.`nom_emprunteur` AS `emprunteur`, `e`.`date_emprunt`, `e`.`date_retour`, `e`.`date_retour_prevue`, `l`.`titre`
+FROM `Emprunts` `e`
+LEFT JOIN `Livres` `l` ON `l`.`id_livre` = `e`.`id_livre`
+WHERE `e`.`date_retour` IS NULL
+ORDER BY `e`.`date_emprunt` DESC', [], false)
+ 5 APPPATH\Controllers\EmpruntController.php(18): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\EmpruntController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EmpruntController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-22 16:34:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 16:35:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 16:35:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 16:40:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 16:40:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-22 16:55:31 --> Error: Class "App\Models\statisticsModel" not found
+[Method: GET, Route: dashboard/statistics]
+in APPPATH\Controllers\StatisticsController.php on line 8.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\statisticsController->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\statisticsController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 16:57:33 --> Error: Class "App\Models\statisticsModel" not found
+[Method: GET, Route: dashboard/statistics]
+in APPPATH\Controllers\StatisticsController.php on line 9.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StatisticsController->index()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StatisticsController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-04-22 17:01:39 --> Unknown column 'categorie' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`', [], false)
+ 5 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Models\StatisticsModel.php(15): CodeIgniter\Model->__call('get', [])
+ 7 APPPATH\Controllers\StatisticsController.php(11): App\Models\StatisticsModel->getLivresParCategorie()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StatisticsController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StatisticsController))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 17:01:39 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'categorie' in 'field list'
+[Method: GET, Route: dashboard/statistics]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`', [], false)
+ 2 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\StatisticsModel.php(15): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\StatisticsController.php(11): App\Models\StatisticsModel->getLivresParCategorie()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StatisticsController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StatisticsController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 17:01:39 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'categorie' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`', [], false)
+ 4 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Models\StatisticsModel.php(15): CodeIgniter\Model->__call('get', [])
+ 6 APPPATH\Controllers\StatisticsController.php(11): App\Models\StatisticsModel->getLivresParCategorie()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StatisticsController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StatisticsController))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 17:01:39 --> [Caused by] mysqli_sql_exception: Unknown column 'categorie' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`', [], false)
+ 5 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Models\StatisticsModel.php(15): CodeIgniter\Model->__call('get', [])
+ 7 APPPATH\Controllers\StatisticsController.php(11): App\Models\StatisticsModel->getLivresParCategorie()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StatisticsController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StatisticsController))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2026-04-22 17:02:00 --> Unknown column 'categorie' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`', [], false)
+ 5 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Models\StatisticsModel.php(15): CodeIgniter\Model->__call('get', [])
+ 7 APPPATH\Controllers\StatisticsController.php(11): App\Models\StatisticsModel->getLivresParCategorie()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StatisticsController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StatisticsController))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 17:02:00 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'categorie' in 'field list'
+[Method: GET, Route: dashboard/statistics]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`', [], false)
+ 2 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\StatisticsModel.php(15): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\StatisticsController.php(11): App\Models\StatisticsModel->getLivresParCategorie()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StatisticsController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StatisticsController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 17:02:00 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'categorie' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`', [], false)
+ 4 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Models\StatisticsModel.php(15): CodeIgniter\Model->__call('get', [])
+ 6 APPPATH\Controllers\StatisticsController.php(11): App\Models\StatisticsModel->getLivresParCategorie()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StatisticsController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StatisticsController))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 17:02:00 --> [Caused by] mysqli_sql_exception: Unknown column 'categorie' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `categorie`, COUNT(*) AS total
+FROM `Livres`
+GROUP BY `categorie`', [], false)
+ 5 SYSTEMPATH\Model.php(759): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Models\StatisticsModel.php(15): CodeIgniter\Model->__call('get', [])
+ 7 APPPATH\Controllers\StatisticsController.php(11): App\Models\StatisticsModel->getLivresParCategorie()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\StatisticsController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\StatisticsController))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-22 17:11:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:11:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:11:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:11:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:13:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:13:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:13:41 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:16:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:21:48 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:24:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:26:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:30:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-22 17:31:56 --> Column 'id_categorie' in where clause is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = :id_categorie:', [...], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\LivreController.php(23): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LivreController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LivreController))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 17:31:56 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'id_categorie' in where clause is ambiguous
+[Method: GET, Route: livres]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = :id_categorie:', [...], false)
+ 2 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\LivreController.php(23): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LivreController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LivreController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 17:31:56 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'id_categorie' in where clause is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = :id_categorie:', [...], false)
+ 4 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\LivreController.php(23): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LivreController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LivreController))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 17:31:56 --> [Caused by] mysqli_sql_exception: Column 'id_categorie' in where clause is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = :id_categorie:', [...], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\LivreController.php(23): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LivreController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LivreController))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-22 17:31:59 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:34:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:35:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:37:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:38:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:39:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:39:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-22 17:39:13 --> Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('UPDATE `Emprunts` SET `date_retour` = \'2026-04-22\', `updated_at` = \'2026-04-22 17:39:13\'
+WHERE `Emprunts`.`id_emprunt` IN (\'5\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `Emprunts` SET `date_retour` = \'2026-04-22\', `updated_at` = \'2026-04-22 17:39:13\'
+WHERE `Emprunts`.`id_emprunt` IN (\'5\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `Emprunts` SET `date_retour` = \'2026-04-22\', `updated_at` = \'2026-04-22 17:39:13\'
+WHERE `Emprunts`.`id_emprunt` IN (\'5\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `Emprunts` SET `date_retour` = :date_retour:, `updated_at` = :updated_at:
+WHERE `Emprunts`.`id_emprunt` IN :Emprunts.id_emprunt:', [...], false)
+ 5 SYSTEMPATH\Model.php(406): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(709): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\EmpruntController.php(122): CodeIgniter\Model->update('5', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\EmpruntController->retour('3')
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EmpruntController))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 17:39:13 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: livres/3/retour]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `Emprunts` SET `date_retour` = :date_retour:, `updated_at` = :updated_at:
+WHERE `Emprunts`.`id_emprunt` IN :Emprunts.id_emprunt:', [...], false)
+ 2 SYSTEMPATH\Model.php(406): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(709): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\EmpruntController.php(122): CodeIgniter\Model->update('5', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\EmpruntController->retour('3')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EmpruntController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 17:39:13 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `Emprunts` SET `date_retour` = \'2026-04-22\', `updated_at` = \'2026-04-22 17:39:13\'
+WHERE `Emprunts`.`id_emprunt` IN (\'5\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `Emprunts` SET `date_retour` = \'2026-04-22\', `updated_at` = \'2026-04-22 17:39:13\'
+WHERE `Emprunts`.`id_emprunt` IN (\'5\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `Emprunts` SET `date_retour` = :date_retour:, `updated_at` = :updated_at:
+WHERE `Emprunts`.`id_emprunt` IN :Emprunts.id_emprunt:', [...], false)
+ 4 SYSTEMPATH\Model.php(406): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(709): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\EmpruntController.php(122): CodeIgniter\Model->update('5', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\EmpruntController->retour('3')
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EmpruntController))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 17:39:13 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('UPDATE `Emprunts` SET `date_retour` = \'2026-04-22\', `updated_at` = \'2026-04-22 17:39:13\'
+WHERE `Emprunts`.`id_emprunt` IN (\'5\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `Emprunts` SET `date_retour` = \'2026-04-22\', `updated_at` = \'2026-04-22 17:39:13\'
+WHERE `Emprunts`.`id_emprunt` IN (\'5\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `Emprunts` SET `date_retour` = \'2026-04-22\', `updated_at` = \'2026-04-22 17:39:13\'
+WHERE `Emprunts`.`id_emprunt` IN (\'5\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `Emprunts` SET `date_retour` = :date_retour:, `updated_at` = :updated_at:
+WHERE `Emprunts`.`id_emprunt` IN :Emprunts.id_emprunt:', [...], false)
+ 5 SYSTEMPATH\Model.php(406): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(709): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\EmpruntController.php(122): CodeIgniter\Model->update('5', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\EmpruntController->retour('3')
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EmpruntController))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-22 17:39:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:39:34 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:39:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 17:39:53 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2026-04-22 17:58:07 --> ArgumentCountError: Too few arguments to function App\Controllers\LivreController::detail(), 0 passed in E:\S4\Mr Rojo\ETU003339\codeigniter4\system\CodeIgniter.php on line 951 and exactly 1 expected
+[Method: GET, Route: livres/2]
+in APPPATH\Controllers\LivreController.php on line 36.
+ 1 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LivreController->detail()
+ 2 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LivreController))
+ 3 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 17:59:24 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: livres/2]
+in APPPATH\Views\livres\detail.php on line 3.
+ 1 APPPATH\Views\livres\detail.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'E:\\S4\\Mr Rojo\\ETU003339\\codeigniter4\\app\\Views\\livres\\detail.php', 3)
+ 2 SYSTEMPATH\View\View.php(240): include('E:\\S4\\Mr Rojo\\ETU003339\\codeigniter4\\app\\Views\\livres\\detail.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('livres/detail', [], true)
+ 5 APPPATH\Controllers\LivreController.php(52): view('livres/detail', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LivreController->detail('$id')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LivreController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-22 18:20:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 19:06:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 19:06:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 19:06:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 19:07:22 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-22 19:07:25 --> Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('UPDATE `Emprunts` SET `date_retour` = \'2026-04-22\', `updated_at` = \'2026-04-22 19:07:25\'
+WHERE `Emprunts`.`id_emprunt` IN (\'5\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `Emprunts` SET `date_retour` = \'2026-04-22\', `updated_at` = \'2026-04-22 19:07:25\'
+WHERE `Emprunts`.`id_emprunt` IN (\'5\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `Emprunts` SET `date_retour` = \'2026-04-22\', `updated_at` = \'2026-04-22 19:07:25\'
+WHERE `Emprunts`.`id_emprunt` IN (\'5\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `Emprunts` SET `date_retour` = :date_retour:, `updated_at` = :updated_at:
+WHERE `Emprunts`.`id_emprunt` IN :Emprunts.id_emprunt:', [...], false)
+ 5 SYSTEMPATH\Model.php(406): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(709): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\EmpruntController.php(122): CodeIgniter\Model->update('5', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\EmpruntController->retour('3')
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EmpruntController))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 19:07:25 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+[Method: POST, Route: livres/3/retour]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `Emprunts` SET `date_retour` = :date_retour:, `updated_at` = :updated_at:
+WHERE `Emprunts`.`id_emprunt` IN :Emprunts.id_emprunt:', [...], false)
+ 2 SYSTEMPATH\Model.php(406): CodeIgniter\Database\BaseBuilder->update()
+ 3 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 4 SYSTEMPATH\Model.php(709): CodeIgniter\BaseModel->update([...], [...])
+ 5 APPPATH\Controllers\EmpruntController.php(122): CodeIgniter\Model->update('5', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\EmpruntController->retour('3')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EmpruntController))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 19:07:25 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `Emprunts` SET `date_retour` = \'2026-04-22\', `updated_at` = \'2026-04-22 19:07:25\'
+WHERE `Emprunts`.`id_emprunt` IN (\'5\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `Emprunts` SET `date_retour` = \'2026-04-22\', `updated_at` = \'2026-04-22 19:07:25\'
+WHERE `Emprunts`.`id_emprunt` IN (\'5\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `Emprunts` SET `date_retour` = :date_retour:, `updated_at` = :updated_at:
+WHERE `Emprunts`.`id_emprunt` IN :Emprunts.id_emprunt:', [...], false)
+ 4 SYSTEMPATH\Model.php(406): CodeIgniter\Database\BaseBuilder->update()
+ 5 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 6 SYSTEMPATH\Model.php(709): CodeIgniter\BaseModel->update([...], [...])
+ 7 APPPATH\Controllers\EmpruntController.php(122): CodeIgniter\Model->update('5', [...])
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\EmpruntController->retour('3')
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EmpruntController))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 19:07:25 --> [Caused by] mysqli_sql_exception: Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('UPDATE `Emprunts` SET `date_retour` = \'2026-04-22\', `updated_at` = \'2026-04-22 19:07:25\'
+WHERE `Emprunts`.`id_emprunt` IN (\'5\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `Emprunts` SET `date_retour` = \'2026-04-22\', `updated_at` = \'2026-04-22 19:07:25\'
+WHERE `Emprunts`.`id_emprunt` IN (\'5\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `Emprunts` SET `date_retour` = \'2026-04-22\', `updated_at` = \'2026-04-22 19:07:25\'
+WHERE `Emprunts`.`id_emprunt` IN (\'5\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2521): CodeIgniter\Database\BaseConnection->query('UPDATE `Emprunts` SET `date_retour` = :date_retour:, `updated_at` = :updated_at:
+WHERE `Emprunts`.`id_emprunt` IN :Emprunts.id_emprunt:', [...], false)
+ 5 SYSTEMPATH\Model.php(406): CodeIgniter\Database\BaseBuilder->update()
+ 6 SYSTEMPATH\BaseModel.php(1074): CodeIgniter\Model->doUpdate([...], [...])
+ 7 SYSTEMPATH\Model.php(709): CodeIgniter\BaseModel->update([...], [...])
+ 8 APPPATH\Controllers\EmpruntController.php(122): CodeIgniter\Model->update('5', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\EmpruntController->retour('3')
+10 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\EmpruntController))
+11 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-22 19:07:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 19:07:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 19:08:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 19:08:33 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 19:08:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 19:08:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-22 19:08:53 --> Column 'id_categorie' in where clause is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = :id_categorie:', [...], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\LivreController.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LivreController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LivreController))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 19:08:53 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'id_categorie' in where clause is ambiguous
+[Method: GET, Route: livres]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = :id_categorie:', [...], false)
+ 2 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\LivreController.php(26): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LivreController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LivreController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 19:08:53 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'id_categorie' in where clause is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = :id_categorie:', [...], false)
+ 4 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\LivreController.php(26): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LivreController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LivreController))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 19:08:53 --> [Caused by] mysqli_sql_exception: Column 'id_categorie' in where clause is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `id_categorie` = :id_categorie:', [...], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\LivreController.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LivreController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LivreController))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-22 19:08:57 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+ERROR - 2026-04-22 19:10:12 --> Column 'id_categorie' in where clause is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `titre` LIKE \'%Le seigneur des Anneaux%\' ESCAPE \'!\'
+OR  `auteur` LIKE \'%Le seigneur des Anneaux%\' ESCAPE \'!\'
+AND `id_categorie` = \'2\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `titre` LIKE \'%Le seigneur des Anneaux%\' ESCAPE \'!\'
+OR  `auteur` LIKE \'%Le seigneur des Anneaux%\' ESCAPE \'!\'
+AND `id_categorie` = \'2\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `titre` LIKE \'%Le seigneur des Anneaux%\' ESCAPE \'!\'
+OR  `auteur` LIKE \'%Le seigneur des Anneaux%\' ESCAPE \'!\'
+AND `id_categorie` = \'2\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `titre` LIKE :titre: ESCAPE \'!\'
+OR  `auteur` LIKE :auteur: ESCAPE \'!\'
+AND `id_categorie` = :id_categorie:', [...], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\LivreController.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LivreController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LivreController))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 19:10:12 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'id_categorie' in where clause is ambiguous
+[Method: GET, Route: livres]
+in SYSTEMPATH\Database\BaseConnection.php on line 865.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `titre` LIKE :titre: ESCAPE \'!\'
+OR  `auteur` LIKE :auteur: ESCAPE \'!\'
+AND `id_categorie` = :id_categorie:', [...], false)
+ 2 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\LivreController.php(26): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LivreController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LivreController))
+ 7 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 19:10:12 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'id_categorie' in where clause is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 310.
+ 1 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `titre` LIKE \'%Le seigneur des Anneaux%\' ESCAPE \'!\'
+OR  `auteur` LIKE \'%Le seigneur des Anneaux%\' ESCAPE \'!\'
+AND `id_categorie` = \'2\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `titre` LIKE \'%Le seigneur des Anneaux%\' ESCAPE \'!\'
+OR  `auteur` LIKE \'%Le seigneur des Anneaux%\' ESCAPE \'!\'
+AND `id_categorie` = \'2\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `titre` LIKE :titre: ESCAPE \'!\'
+OR  `auteur` LIKE :auteur: ESCAPE \'!\'
+AND `id_categorie` = :id_categorie:', [...], false)
+ 4 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\LivreController.php(26): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LivreController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LivreController))
+ 9 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-22 19:10:12 --> [Caused by] mysqli_sql_exception: Column 'id_categorie' in where clause is ambiguous
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 300.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(300): mysqli->query('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `titre` LIKE \'%Le seigneur des Anneaux%\' ESCAPE \'!\'
+OR  `auteur` LIKE \'%Le seigneur des Anneaux%\' ESCAPE \'!\'
+AND `id_categorie` = \'2\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(910): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `titre` LIKE \'%Le seigneur des Anneaux%\' ESCAPE \'!\'
+OR  `auteur` LIKE \'%Le seigneur des Anneaux%\' ESCAPE \'!\'
+AND `id_categorie` = \'2\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(827): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `titre` LIKE \'%Le seigneur des Anneaux%\' ESCAPE \'!\'
+OR  `auteur` LIKE \'%Le seigneur des Anneaux%\' ESCAPE \'!\'
+AND `id_categorie` = \'2\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `Livres`.*, `Categories`.`nom_categorie`
+FROM `Livres`
+LEFT JOIN `Categories` ON `Categories`.`id_categorie` = `Livres`.`id_categorie`
+WHERE `titre` LIKE :titre: ESCAPE \'!\'
+OR  `auteur` LIKE :auteur: ESCAPE \'!\'
+AND `id_categorie` = :id_categorie:', [...], false)
+ 5 SYSTEMPATH\Model.php(253): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(676): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\LivreController.php(26): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\LivreController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LivreController))
+10 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(60): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2026-04-22 19:11:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 19:13:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 19:13:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 19:13:45 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 19:13:51 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 19:14:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 19:14:08 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2026-04-22 19:14:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
